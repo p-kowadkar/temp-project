@@ -1,0 +1,15 @@
+{
+  "name": "temp-project",
+  "version": "1.0.0",
+  "description": "A simple configuration file",
+  "settings": {
+    "debug": false,
+    "timeout": 3000,
+    "maxRetries": 3
+  },
+  "features": [
+    "logging",
+    "caching",
+    "monitoring"
+  ]
+}
